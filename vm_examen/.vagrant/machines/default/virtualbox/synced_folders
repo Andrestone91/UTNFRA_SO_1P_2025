@@ -1,0 +1,1 @@
+{"virtualbox":{"/home/vagrant/carpeta_compartida":{"guestpath":"/home/vagrant/carpeta_compartida","hostpath":"C:/OS/repogit/UTN-FRA_SO_Examenes/202509/vm_examen/compartido","disabled":false,"__vagrantfile":true},"/vagrant":{"guestpath":"/vagrant","hostpath":"C:/OS/repogit/UTN-FRA_SO_Examenes/202509/vm_examen","disabled":false,"__vagrantfile":true}}}
